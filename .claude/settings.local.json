@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python dashboard.py)",
+      "mcp__plugin_playwright_playwright__browser_navigate",
+      "mcp__plugin_playwright_playwright__browser_take_screenshot",
+      "Bash(pip show:*)",
+      "Bash(python:*)",
+      "mcp__plugin_playwright_playwright__browser_press_key",
+      "Bash(python3:*)"
+    ]
+  }
+}
