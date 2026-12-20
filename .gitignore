@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# Impostazioni locali dell'assistente di codice
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
