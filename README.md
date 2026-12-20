@@ -54,3 +54,7 @@ Python 3.11 · Pandas · Matplotlib · Seaborn · HTML/CSS statico · GitHub Pag
 ## Contatti
 
 Pietro Cammise — [pietro_cam@hotmail.com](mailto:pietro_cam@hotmail.com) · [GitHub](https://github.com/Auticad) · [CV](https://auticad.github.io/cv_cammise)
+
+## Licenza
+
+MIT: vedi [LICENSE](LICENSE).
